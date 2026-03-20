@@ -1,0 +1,489 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:fitsSystemWindows="true"
+    android:background="@color/gray_100"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".CivilianDashboard">
+
+    <!-- Toolbar -->
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="0dp"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/purple_200"
+        app:titleTextColor="@color/white"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:paddingHorizontal="8dp">
+
+            <!-- Left: Logo + Title -->
+            <LinearLayout
+                android:id="@+id/left_container"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent">
+
+                <ImageView
+                    android:id="@+id/logo"
+                    android:layout_width="100dp"
+                    android:layout_height="40dp"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/icon" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:text="सशक्त - नागरिक पोर्टल"
+                    android:textColor="@android:color/white"
+                    android:textStyle="bold"
+                    android:textSize="18sp" />
+            </LinearLayout>
+
+            <!-- Right: Logout Button -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_logout"
+                style="@style/Widget.Material3.Button.TextButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Logout"
+                android:textSize="@dimen/text_size_m"
+                android:textColor="@android:color/white"
+                android:textAllCaps="false"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </com.google.android.material.appbar.MaterialToolbar>
+
+    <!-- Lottie Loader -->
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/lottieLoading"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        app:lottie_autoPlay="false"
+        app:lottie_loop="true"
+        app:lottie_rawRes="@raw/spinner"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Header -->
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/search_header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/civilian_dashboard_header"
+        android:textAlignment="center"
+        android:textColor="@color/purple_200"
+        android:layout_marginTop="10dp"
+        android:paddingBottom="10dp"
+        android:textSize="@dimen/text_size_l"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/toolbar"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Search Section -->
+    <LinearLayout
+        android:id="@+id/ll_search"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="@dimen/padding_xs"
+        android:layout_margin="@dimen/activity_horizontal_margin"
+        android:background="@drawable/bg_rounded_border"
+        android:layout_marginHorizontal="@dimen/margin_xs"
+        app:layout_constraintTop_toBottomOf="@id/search_header"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+
+        >
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/textInputLayout"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:minHeight="0dp"
+            android:layout_weight="3"
+            android:hint="वाहन नंबर लिखें"
+            android:paddingVertical="0dp"
+            android:paddingBottom="0dp"
+            app:boxBackgroundMode="none"
+            app:endIconMode="clear_text">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/txt_vehicleNo"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/text_size_xl"
+                android:padding="0dp"
+                android:inputType="textCapCharacters"
+                android:singleLine="true"
+                android:imeOptions="actionSearch"
+                android:textColor="@color/black"
+                android:maxLength="14"
+                android:textSize="@dimen/text_size_xs"/>
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/searchBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:backgroundTint="@color/purple_200"
+            android:insetTop="0dp"
+            app:rippleColor="@color/calm_green"
+            android:insetBottom="0dp"
+            android:minHeight="0dp"
+            android:padding="10dp"
+            android:elevation="2dp"
+            android:text="@string/search_btn"
+            android:textColor="@android:color/white"
+            app:cornerRadius="30dp"
+            app:icon="@drawable/ic_search"
+            app:iconGravity="textStart"
+            app:iconTint="@android:color/white"
+            app:iconPadding="8dp" />
+
+    </LinearLayout>
+
+
+
+    <LinearLayout
+        android:id="@+id/txtResult_ll"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:visibility="gone"
+        android:padding="@dimen/padding_xm"
+        app:layout_constraintTop_toBottomOf="@id/ll_search"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/bg_error"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:id="@+id/txtResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="20dp"
+            android:visibility="visible"
+            android:textAlignment="center"
+            android:textColor="@color/black"
+            android:textSize="@dimen/text_size_x" />
+    </LinearLayout>
+
+    <!-- Scrollable Results -->
+    <ScrollView
+        android:id="@+id/scrollView2"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:padding="@dimen/padding_xm"
+        android:layout_marginVertical="@dimen/margin_xss"
+        android:fillViewport="true"
+        app:layout_constraintTop_toBottomOf="@id/ll_search"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+
+
+        <LinearLayout
+            android:id="@+id/ll_result"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone"
+            android:layout_marginHorizontal="@dimen/margin_xs">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/purple_200"
+                android:orientation="horizontal"
+                android:padding="5dp">
+
+                <TextView
+                    android:layout_width="30dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:text="श्रेणी"
+                    android:textColor="@android:color/white"
+                    android:textSize="@dimen/text_size_xs"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="2"
+                    android:gravity="center"
+                    android:text="विवरण"
+                    android:textColor="@android:color/white"
+                    android:textSize="@dimen/text_size_xs"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/card_result"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="1dp"
+                app:cardElevation="5dp"
+                app:cardBackgroundColor="@color/seachell">
+
+                <TableLayout
+                    android:id="@+id/table_result"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:stretchColumns="1">
+
+                    <!-- TableRows: FIR, Owner, Address, etc. -->
+                    <TableRow android:padding="3dp">
+                        <TextView style="@style/Label" android:text="@string/label_district" />
+                        <TextView android:id="@+id/tv_district"
+                            style="@style/Value"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_column="1"
+                            android:layout_span="1"
+                            android:ellipsize="none"
+                            android:lineSpacingExtra="2dp"
+                            android:maxLines="10" />
+                    </TableRow>
+
+                    <TableRow android:padding="3dp">
+                        <TextView style="@style/Label" android:text="@string/label_thana"/>
+                        <TextView android:id="@+id/tv_thana" style="@style/Value"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_column="1"
+                            android:layout_span="1"
+                            android:ellipsize="none"
+                            android:lineSpacingExtra="2dp"
+                            android:maxLines="10"
+                            />
+                    </TableRow>
+
+                    <TableRow android:padding="3dp">
+                        <TextView style="@style/Label" android:text="@string/label_fir_no" />
+                        <TextView android:id="@+id/tv_fir_no" style="@style/Value"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_column="1"
+                            android:layout_span="1"
+                            android:ellipsize="none"
+                            android:lineSpacingExtra="2dp"
+                            android:maxLines="10"
+                            />
+
+                    </TableRow >
+
+                    <TableRow android:padding="3dp">
+                        <TextView style="@style/Label" android:text="@string/label_owner" />
+                        <TextView   android:id="@+id/tv_owner"
+                            style="@style/Value"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_column="1"
+                            android:layout_span="1"
+                            android:ellipsize="none"
+                            android:lineSpacingExtra="2dp"
+                            android:maxLines="10" />
+                    </TableRow>
+
+                    <TableRow android:padding="3dp">
+                        <TextView style="@style/Label" android:text="@string/label_address" />
+                        <TextView android:id="@+id/tv_address"
+                            style="@style/Value"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_column="1"
+                            android:layout_span="1"
+                            android:ellipsize="none"
+                            android:lineSpacingExtra="2dp"
+                            android:maxLines="10" />
+                    </TableRow>
+
+                    <TableRow android:padding="3dp">
+                        <TextView style="@style/Label" android:text="@string/label_vehicle" />
+                        <TextView android:id="@+id/tv_vehicle" style="@style/Value"
+
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_column="1"
+                            android:layout_span="1"
+                            android:ellipsize="none"
+                            android:lineSpacingExtra="2dp"
+                            android:maxLines="10"
+                            />
+                    </TableRow>
+
+                    <TableRow android:padding="3dp">
+                        <TextView style="@style/Label" android:text="@string/label_type" />
+                        <TextView android:id="@+id/tv_type" style="@style/Value"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_column="1"
+                            android:layout_span="1"
+                            android:ellipsize="none"
+                            android:lineSpacingExtra="2dp"
+                            android:maxLines="10"
+                            />
+                    </TableRow>
+
+                    <TableRow android:padding="3dp">
+                        <TextView style="@style/Label" android:text="@string/label_regno" />
+                        <TextView android:id="@+id/tv_regno" style="@style/Value"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_column="1"
+                            android:layout_span="1"
+                            android:ellipsize="none"
+                            android:lineSpacingExtra="2dp"
+                            android:maxLines="10"
+
+                            />
+                    </TableRow>
+
+                    <TableRow android:padding="3dp">
+                        <TextView style="@style/Label" android:text="@string/label_engine" />
+                        <TextView android:id="@+id/tv_engine" style="@style/Value"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_column="1"
+                            android:layout_span="1"
+                            android:ellipsize="none"
+                            android:lineSpacingExtra="2dp"
+                            android:maxLines="10"
+                            />
+                    </TableRow>
+
+                    <TableRow android:padding="3dp">
+                        <TextView style="@style/Label" android:text="@string/label_chassis" />
+                        <TextView android:id="@+id/tv_chassis" style="@style/Value"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_column="1"
+                            android:layout_span="1"
+                            android:ellipsize="none"
+                            android:lineSpacingExtra="2dp"
+                            android:maxLines="10"/>
+                    </TableRow>
+
+                    <TableRow android:padding="3dp">
+                        <TextView style="@style/Label" android:text="@string/label_report_date" />
+                        <TextView android:id="@+id/tv_report" style="@style/Value"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_column="1"
+                            android:layout_span="1"
+                            android:ellipsize="none"
+                            android:lineSpacingExtra="2dp"
+                            android:maxLines="10"/>
+                    </TableRow>
+
+                    <TableRow android:padding="3dp">
+                        <TextView style="@style/Label" android:text="@string/label_incident_date" />
+                        <TextView android:id="@+id/tv_incident" style="@style/Value"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_column="1"
+                            android:layout_span="1"
+                            android:ellipsize="none"
+                            android:lineSpacingExtra="2dp"
+                            android:maxLines="10"/>
+                    </TableRow>
+
+                    <TableRow android:padding="3dp">
+                        <TextView style="@style/Label" android:text="@string/label_place" />
+                        <TextView  android:id="@+id/tv_place"
+                            style="@style/Value"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_column="1"
+                            android:layout_span="1"
+                            android:ellipsize="none"
+                            android:lineSpacingExtra="2dp"
+                            android:maxLines="10"  />
+                    </TableRow>
+                    <TableRow android:padding="3dp">
+                        <TextView style="@style/Label" android:text="@string/label_mono" />
+                        <TextView  android:id="@+id/tv_mono"
+                            style="@style/Value"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_column="1"
+                            android:layout_span="1"
+                            android:ellipsize="none"
+                            android:lineSpacingExtra="2dp"
+                            android:maxLines="10"  />
+                    </TableRow>
+                </TableLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Vehicle Found Card -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginVertical="@dimen/margin_s"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="5dp"
+                app:cardBackgroundColor="@color/white">
+
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="@dimen/padding_xs"
+    android:gravity="center_vertical"
+    >
+    <androidx.appcompat.widget.AppCompatImageView
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:src="@drawable/info_icon"
+        android:scaleType="centerInside"
+        />
+
+
+
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/txt_vehiclefound"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/vehicle_found"
+        android:autoLink="phone"
+        android:textStyle="bold"
+        android:textColor="@color/colorGreen"
+        android:textAlignment="center"
+        android:textSize="@dimen/text_size_xs" />
+
+
+</LinearLayout>
+
+
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,119 @@
+<resources>
+    <string name="app_name">सशक्त</string>
+    <string-array name="common_array">
+        <item>--- चुनें ---</item>
+    </string-array>
+    <string-array name="training_array">
+        <item>--- चुनें ---</item>
+        <item>Basic Training</item>
+        <item>Junglewar</item>
+        <item>CyberCrime</item>
+        <item>CCTNS</item>
+        <item>Traffic</item>
+        <item>Other</item>
+    </string-array>
+    <string-array name="range_array">
+        <item>--- चुनें ---</item>
+        <item>Bilaspur Range</item>
+        <item>Bastar Range</item>
+        <item>Durg Range</item>
+        <item>Raigarh Range</item>
+        <item>Rajnandgaon Range</item>
+        <item>Raipur Range</item>
+        <item>Sarguja Range</item>
+        <item>P.H.Q.</item>
+        <item>Others</item>
+    </string-array>
+    <string-array name="binary_array">
+        <item>हाँ</item>
+        <item>नहीं</item>
+    </string-array>
+    <string-array name="gender_array">
+        <item>लिंग चुनें </item>
+        <item>महिला </item>
+        <item>पुरुष </item>
+        <item>ट्रांसजेन्डर </item>
+    </string-array>
+    <string-array name="caste_array">
+        <item>जाति /वर्ग  चुनें </item>
+        <item>ओबीसी (OBC) </item>
+        <item>एस.टी (ST )  </item>
+        <item>एस.सी (SC)  </item>
+        <item>सामान्य (General)  </item>
+    </string-array>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="about_app">This app is conceptualized by \n  Sh. Ram Gopal Garg IPS \n to enable the Chhattisgarh police personnel search stolen vehicles in an easy and quick manner.\n It has been developed in coordination with IIT Bhilai.</string>
+    <string name="sashakt_logo">Sashakt-Logo</string>
+    <string name="cg_police_logo">CG Police -Logo</string>
+    <string name="cg_police">छत्तीसगढ़ पुलिस</string>
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+
+    <string name="lorem_ipsum">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam in scelerisque sem. Mauris
+        volutpat, dolor id interdum ullamcorper, risus dolor egestas lectus, sit amet mattis purus
+        dui nec risus. Maecenas non sodales nisi, vel dictum dolor. Class aptent taciti sociosqu ad
+        litora torquent per conubia nostra, per inceptos himenaeos. Suspendisse blandit eleifend
+        diam, vel rutrum tellus vulputate quis. Aliquam eget libero aliquet, imperdiet nisl a,
+        ornare ex. Sed rhoncus est ut libero porta lobortis. Fusce in dictum tellus.\n\n
+        Suspendisse interdum ornare ante. Aliquam nec cursus lorem. Morbi id magna felis. Vivamus
+        egestas, est a condimentum egestas, turpis nisl iaculis ipsum, in dictum tellus dolor sed
+        neque. Morbi tellus erat, dapibus ut sem a, iaculis tincidunt dui. Interdum et malesuada
+        fames ac ante ipsum primis in faucibus. Curabitur et eros porttitor, ultricies urna vitae,
+        molestie nibh. Phasellus at commodo eros, non aliquet metus. Sed maximus nisl nec dolor
+        bibendum, vel congue leo egestas.\n\n
+        Sed interdum tortor nibh, in sagittis risus mollis quis. Curabitur mi odio, condimentum sit
+        amet auctor at, mollis non turpis. Nullam pretium libero vestibulum, finibus orci vel,
+        molestie quam. Fusce blandit tincidunt nulla, quis sollicitudin libero facilisis et. Integer
+        interdum nunc ligula, et fermentum metus hendrerit id. Vestibulum lectus felis, dictum at
+        lacinia sit amet, tristique id quam. Cras eu consequat dui. Suspendisse sodales nunc ligula,
+        in lobortis sem porta sed. Integer id ultrices magna, in luctus elit. Sed a pellentesque
+        est.\n\n
+        Aenean nunc velit, lacinia sed dolor sed, ultrices viverra nulla. Etiam a venenatis nibh.
+        Morbi laoreet, tortor sed facilisis varius, nibh orci rhoncus nulla, id elementum leo dui
+        non lorem. Nam mollis ipsum quis auctor varius. Quisque elementum eu libero sed commodo. In
+        eros nisl, imperdiet vel imperdiet et, scelerisque a mauris. Pellentesque varius ex nunc,
+        quis imperdiet eros placerat ac. Duis finibus orci et est auctor tincidunt. Sed non viverra
+        ipsum. Nunc quis augue egestas, cursus lorem at, molestie sem. Morbi a consectetur ipsum, a
+        placerat diam. Etiam vulputate dignissim convallis. Integer faucibus mauris sit amet finibus
+        convallis.\n\n
+        Phasellus in aliquet mi. Pellentesque habitant morbi tristique senectus et netus et
+        malesuada fames ac turpis egestas. In volutpat arcu ut felis sagittis, in finibus massa
+        gravida. Pellentesque id tellus orci. Integer dictum, lorem sed efficitur ullamcorper,
+        libero justo consectetur ipsum, in mollis nisl ex sed nisl. Donec maximus ullamcorper
+        sodales. Praesent bibendum rhoncus tellus nec feugiat. In a ornare nulla. Donec rhoncus
+        libero vel nunc consequat, quis tincidunt nisl eleifend. Cras bibendum enim a justo luctus
+        vestibulum. Fusce dictum libero quis erat maximus, vitae volutpat diam dignissim.
+    </string>
+    <string name="vehicle_not_found" >क्षमा करें, यह वाहन की जानकारी हमारे डेटाबेस में उपलब्ध नहीं है।
+अधिक जानकारी के लिए कृपया निकटतम पुलिस थाने अथवा सशक्त एप्लीकेशन के नोडल उपनिरीक्षक डॉ. संकल्प राय से मोबाइल नंबर 9302236483 पर संपर्क करें।</string>
+    <string name="vehicle_found">अधिक जानकारी के लिए संबंधित पुलिस थाने अथवा सशक्त एप्लीकेशन के नोडल उपनिरीक्षक डॉ. संकल्प राय से मोबाइल नंबर 9302236483 पर संपर्क करें।
+</string>
+    <string name="civilian_dashboard_header">वाहन नंबर लिखें, फिर सर्च करे</string>
+<string name="search_btn">सर्च करें</string>
+
+    <string name="label_fir_no">🚨 अपराध क्रमांक:</string>
+    <string name="label_owner">👤 वाहन स्वामी का नाम:</string>
+    <string name="label_address">🏠 वाहन स्वामी का पता:</string>
+    <string name="label_vehicle">🚗 वाहन का नाम:</string>
+    <string name="label_type">🛻 वाहन का प्रकार:</string>
+    <string name="label_regno">📋 रजिस्ट्रेशन नंबर:</string>
+    <string name="label_engine">⚙ इंजन नंबर:</string>
+    <string name="label_chassis">🪪 चेसिस नंबर:</string>
+    <string name="label_report_date">📅 रिपोर्ट दिनांक:</string>
+    <string name="label_incident_date">📅 घटना दिनांक:</string>
+    <string name="label_place">📍 घटना स्थल:</string>
+    <string name="label_mono">📞 मालिक का नंबर:</string>
+    <string name="label_district">🏣 ज़िला:</string>
+    <string name="label_thana">🏛️ थाना:</string>
+    <string name="about_sashakt">सशक्त ऐप चोरी हुए वाहनों का डेटाबेस है। यदि आपको कोई संदिग्ध वाहन दिखाई देता है, तो इस ऐप से ज्ञात कर सकते हैं कि वह चोरी किया हुआ वाहन है क्या। उसके पश्चात उसकी जानकारी पुलिस को दे सकते हैं।
+</string>
+    <string name="header_signup">पंजीकरण के लिए अपनी जानकारी भरें</string>
+    <string name="whatsapp_no">9479192624</string>
+    <string name="tutorial_txt">👉 ऐप ट्यूटोरियल के लिए यहाँ क्लिक करें </string>
+    <string name="login_txt">वर्तमान यूजर्स ( यूजर आईडी व पासवर्ड से लॉगिन करे। )</string>
+</resources>

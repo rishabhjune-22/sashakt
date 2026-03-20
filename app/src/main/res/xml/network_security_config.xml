@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+            <certificates src="@raw/cgpolice"/>
+        </trust-anchors>
+    </base-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">https://cgpolice.gov.in</domain>
+        <domain includeSubdomains="true">https://sashakt.cgpolice.gov.in</domain>
+    </domain-config>
+</network-security-config>

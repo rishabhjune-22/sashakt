@@ -1,0 +1,105 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.sparkleserv.sargujapolice'
+    compileSdk 35
+    defaultConfig {
+        applicationId "com.sparkleserv.sargujapolice"
+        minSdk 29
+        targetSdk 35
+        versionCode 17
+        versionName "4.0"
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+    signingConfigs {
+        release {
+            storeFile file("D:\\_current\\SargujaPolice__Android\\key\\SargujaPoliceKeyStore.jks")
+            storePassword "Sp@2231!"
+            keyAlias "sp0"
+            keyPassword "Sp@2231!"
+            v2SigningEnabled true  // Enables APK Signature Scheme v2
+        }
+    }
+    buildTypes {
+        debug {
+            // Enable network debug config here if QA needs HTTP
+            // resValue "xml", "network_security_config", "@xml/network_security_config_debug"
+            applicationIdSuffix ".debug"
+            debuggable true
+        }
+        release {
+            signingConfig signingConfigs.release
+            minifyEnabled true
+            shrinkResources true
+            debuggable false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+        releaseDebug {
+            initWith release
+            debuggable true         // allows USB debugging & logcat
+            signingConfig signingConfigs.release
+            matchingFallbacks = ['release', 'debug']
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+    buildFeatures {
+        viewBinding true
+    }
+    dataBinding {
+        enabled = true
+    }
+    packagingOptions {
+        exclude 'META-INF/*'
+        exclude 'META-INF/services/*'
+        exclude 'META-INF/com/android/build/gradle/*'
+        exclude 'META-INF/androidx.*'
+        exclude 'META-INF/kotlinx.*'
+    }
+}
+
+dependencies {
+
+    implementation 'androidx.legacy:legacy-support-v4:1.0.0'
+    implementation 'androidx.navigation:navigation-fragment:2.5.1'
+    implementation 'androidx.navigation:navigation-ui:2.5.1'
+    implementation 'androidx.media3:media3-exoplayer:1.5.0'
+    implementation 'androidx.activity:activity:1.8.0'
+    def lifecycle_version = '2.8.6'
+    def room_version = '2.6.1'
+    implementation 'androidx.appcompat:appcompat:1.5.0'
+    implementation 'com.google.android.material:material:1.6.1'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+    testImplementation 'junit:junit:4.13.2'
+    androidTestImplementation 'androidx.test.ext:junit:1.1.3'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.4.0'
+    implementation "androidx.lifecycle:lifecycle-livedata-ktx:$lifecycle_version"
+    implementation "androidx.lifecycle:lifecycle-viewmodel-ktx:$lifecycle_version"
+    //retrofit
+    implementation 'com.squareup.retrofit2:retrofit:2.9.0'
+    implementation 'com.squareup.retrofit2:converter-gson:2.2.0'
+    implementation 'com.squareup.retrofit2:converter-scalars:2.1.0'
+    implementation 'com.google.code.gson:gson'
+    //room
+    implementation "androidx.room:room-runtime:$room_version"
+    annotationProcessor "androidx.room:room-compiler:$room_version"
+    implementation 'com.google.firebase:firebase-config:19.1.4'
+    implementation 'androidx.cardview:cardview:1.0.0'
+    implementation 'androidx.recyclerview:recyclerview:1.1.0'
+    implementation 'androidx.recyclerview:recyclerview-selection:1.1.0-rc01'
+    implementation 'com.squareup.picasso:picasso:2.5.2'
+    implementation 'com.github.barteksc:android-pdf-viewer:2.8.2'
+    implementation 'com.zaihuishou:expandablerecycleradapter:1.0.3'
+    implementation 'com.google.android:flexbox:2.0.1'
+    implementation "com.airbnb.android:lottie:6.1.0"
+    implementation 'androidx.media3:media3-exoplayer:1.3.1'
+    implementation 'androidx.media3:media3-ui:1.3.1'
+//    implementation 'org.videolan.android:libvlc-all:3.5.1'
+    implementation "androidx.security:security-crypto:1.1.0-alpha06"
+    implementation 'com.android.volley:volley:1.2.1'
+    implementation 'com.sunfusheng:marqueeview:1.3.3'
+}

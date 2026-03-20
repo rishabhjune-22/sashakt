@@ -1,0 +1,1365 @@
+[
+  {
+    "id": 0,
+    "title": "इमरजेंसी",
+    "contacts": [
+      {
+        "name": "पुलिस",
+        "cont_personal_no": "100"
+      },
+      {
+        "name": "फायर बिग्रेड",
+        "cont_personal_no": "101"
+      },
+      {
+        "name": "आपतकालीन सेवा संजीवनी",
+        "cont_personal_no": "108"
+      },
+      {
+        "name": "एम्बुलंेस महतारी",
+        "cont_personal_no": "102"
+      },
+      {
+        "name": "आरोग्य सेवा",
+        "cont_personal_no": "104"
+      },
+      {
+        "name": "यातायात हेल्पलाईन",
+        "cont_personal_no": "1095"
+      },
+      {
+        "name": "महिला हेल्पलाईन",
+        "cont_personal_no": "1091"
+      },
+      {
+        "name": "अनु.जाति, अनु.जनजाति हेल्पलाईन",
+        "cont_personal_no": "1036"
+      }
+    ]
+  },
+  {
+    "id": 1,
+    "title": "रेल्वे",
+    "contacts": [
+      {
+        "name": "रेल्वे पुछताछ",
+        "cont_personal_no": "193"
+      },
+      {
+        "name": "चीफ स्टेशन मैनेजर",
+        "cont_personal_no": "2102018"
+      },
+      {
+        "name": "डी.आर.एम",
+        "cont_personal_no": "2252200"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "विमानन सेवा",
+    "contacts": [
+      {
+        "name": "ए.टी.सी. टावर",
+        "cont_personal_no": "2418109"
+      },
+      {
+        "name": "टावर कन्ट्रोल ऑफिस",
+        "cont_personal_no": "5418217"
+      },
+      {
+        "name": "एयर इंडिया",
+        "cont_personal_no": "2418201"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "विश्राम गृह",
+    "contacts": [
+      {
+        "name": "न्यू रेस्ट हाउस",
+        "cont_personal_no": "2445955,2445966"
+      },
+      {
+        "name": "पहुना व्हीआईपी गेस्ट हाउस",
+        "cont_personal_no": "2432848"
+      },
+      {
+        "name": "फाॅरेस्ट रेस्ट हाउस",
+        "cont_personal_no": "2432848"
+      },
+      {
+        "name": "एम.एल.ए. रेस्ट हाउस",
+        "cont_personal_no": "2331061"
+      },
+      {
+        "name": "इंदिरा गांधी कृषि वि.वि. गेस्ट हाउस",
+        "cont_personal_no": "2442131"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "गैस एजेंसी",
+    "contacts": [
+      {
+        "name": "गैस हाउस छोटापार",
+        "cont_personal_no": "94252-06766"
+      },
+      {
+        "name": "परवेज एच पी टाटीबंध",
+        "cont_personal_no": "4080190, 98932-12000"
+      },
+      {
+        "name": "कल्याण गैस एजेंसी पंडरी",
+        "cont_personal_no": "2426231, 94062-35596, 94258-34796"
+      },
+      {
+        "name": "रायपुर गैस कंपनी फाफाडीह",
+        "cont_personal_no": "93001-20909"
+      },
+      {
+        "name": "श्री एच.पी. गैस एजेंसी खमतराई",
+        "cont_personal_no": "75090-01000"
+      },
+      {
+        "name": "सांई चंद्रा गैस एजंेसी बुढापारा",
+        "cont_personal_no": "99260-44822"
+      },
+      {
+        "name": "राजेन्द्र गैस एजंेसी टिकरापारा",
+        "cont_personal_no": "98269-63267"
+      },
+      {
+        "name": "विनय गैस एजंेसी खरोरा",
+        "cont_personal_no": "94060-19927"
+      },
+      {
+        "name": "शांति एच.पी. गैस एजंेसी राजेन्द्र नगर रायपुर",
+        "cont_personal_no": "94252-06459"
+      },
+      {
+        "name": "लालमनी इण्डेन गीतांजली नगर रायपुर",
+        "cont_personal_no": "2442545"
+      },
+      {
+        "name": "निकिता इण्डेन शंकर नगर रायपुर",
+        "cont_personal_no": "4023915, 93006-32243"
+      },
+      {
+        "name": "मारूत गैस एजंेसी बढईपारा",
+        "cont_personal_no": "3264973"
+      },
+      {
+        "name": "प्रकाश गैस एजंेसी सर्विस तेलीबांधा",
+        "cont_personal_no": "2433456, 96691-24365"
+      },
+      {
+        "name": "रूकमणी गैस एजेंसी बैरन बाजार",
+        "cont_personal_no": "4023906"
+      },
+      {
+        "name": "फलेम एण्ड फलेम सुभाष स्टेडियम",
+        "cont_personal_no": "6510111, 94252-05115"
+      },
+      {
+        "name": "आकाश गैस देवेन्द्र नगर रायपुर",
+        "cont_personal_no": "6510116, 2552248"
+      },
+      {
+        "name": "किचन क्वीन राजकुमार कालेज के पास",
+        "cont_personal_no": "4023911"
+      },
+      {
+        "name": "गोंडवाना इंडेन लाखे नगर रायपुर",
+        "cont_personal_no": "4073622"
+      },
+      {
+        "name": "गणपति गैस एजेंसी टैगोर नगर	",
+        "cont_personal_no": "78697-01919"
+      },
+      {
+        "name": "जय मुरारी गैस सर्विस आरडीए बिल्डिंग",
+        "cont_personal_no": "4013727, 98937-66111,07718012345,07715012345"
+      },
+      {
+        "name": "लक्ष्मी गैस एजेंसी बैरन बाजार",
+        "cont_personal_no": "4050845, 93291-13578"
+      },
+      {
+        "name": "आदर्श गैस एजेंसी चंदखुरी",
+        "cont_personal_no": "99932-36509"
+      },
+      {
+        "name": "अमर इण्डेन गैस एजेंसी बीरगाँव",
+        "cont_personal_no": "3260490"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "डाक विभाग",
+    "contacts": [
+      {
+        "name": "मुख्य पोस्ट मास्टर जनरल",
+        "cont_personal_no": "2233400,फैक्स 2233194"
+      },
+      {
+        "name": "निदेशक डाक सेवायें",
+        "cont_personal_no": "2534194, फैक्स 2236671"
+      },
+      {
+        "name": "सहायक निदेशक-1",
+        "cont_personal_no": "2234591"
+      },
+      {
+        "name": "सहायक निदेशक-2",
+        "cont_personal_no": "2227621"
+      },
+      {
+        "name": "सहायक निदेशक-3",
+        "cont_personal_no": "2537301"
+      },
+      {
+        "name": "सहायक निदेशक-4",
+        "cont_personal_no": "2236388"
+      },
+      {
+        "name": "लेखाधिकारी",
+        "cont_personal_no": "2234376"
+      },
+      {
+        "name": "छटाई सहायक अधीक्षक एसएएस",
+        "cont_personal_no": "2236955"
+      },
+      {
+        "name": "उप निदेशक लेखा डाक",
+        "cont_personal_no": "2273709"
+      },
+      {
+        "name": "प्रवर अधीक्षक डाकधर",
+        "cont_personal_no": "2880450"
+      },
+      {
+        "name": "सहायक अधीक्षक डाकधर मुख्यालय",
+        "cont_personal_no": "2880438"
+      },
+      {
+        "name": "सहायक अधीक्षक दौरा",
+        "cont_personal_no": "2880428"
+      },
+      {
+        "name": "शिकायत निरीक्षक",
+        "cont_personal_no": "2880427"
+      },
+      {
+        "name": "प्रधान डाकपाल",
+        "cont_personal_no": "2234577"
+      },
+      {
+        "name": "अधीक्षक,रेल डाक सेवा",
+        "cont_personal_no": "2882010"
+      },
+      {
+        "name": "अधीक्षक डाक वस्तु भंडार	",
+        "cont_personal_no": "2273674"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "ब्लड बैंक",
+    "contacts": [
+      {
+        "name": "ब्लड बैंक रेडक्रास",
+        "cont_personal_no": "288011"
+      },
+      {
+        "name": "सिटी ब्लड बैंक",
+        "cont_personal_no": "6460810, 4096061"
+      },
+      {
+        "name": "बिलास ब्लड बैंक",
+        "cont_personal_no": "4009304"
+      },
+      {
+        "name": "सांई सहारा ब्लड बैंक",
+        "cont_personal_no": "2551050"
+      },
+      {
+        "name": "यूनाईटेड ब्लड बैंक",
+        "cont_personal_no": "2426214"
+      },
+      {
+        "name": "राजधानी ब्लड बैंक मेनरोड",
+        "cont_personal_no": "2292420"
+      },
+      {
+        "name": "बढईपारा	",
+        "cont_personal_no": "2292130"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "विधुत संबंधी	",
+    "contacts": [
+      {
+        "name": "मुख्य विद्युत शिकयत केन्द्र (टोल फ्री)",
+        "cont_personal_no": "1912"
+      },
+      {
+        "name": "लाखे नगर शिकायत केन्द्र",
+        "cont_personal_no": "2574799"
+      },
+      {
+        "name": "डी.डी.नगर",
+        "cont_personal_no": "2574415"
+      },
+      {
+        "name": "चंगोराभाठा",
+        "cont_personal_no": "2102163"
+      },
+      {
+        "name": "टिकरापारा",
+        "cont_personal_no": "2574614"
+      },
+      {
+        "name": "रांवाभाठा",
+        "cont_personal_no": "2574738"
+      },
+      {
+        "name": "गंज	",
+        "cont_personal_no": "257497"
+      },
+      {
+        "name": "नयापारा	",
+        "cont_personal_no": "257498"
+      },
+      {
+        "name": "सिविल लाईन",
+        "cont_personal_no": "257471"
+      },
+      {
+        "name": "दलदल सिवनी	",
+        "cont_personal_no": "2104786"
+      },
+      {
+        "name": "बुढापारा",
+        "cont_personal_no": "2574774"
+      },
+      {
+        "name": "शास्त्री चैक",
+        "cont_personal_no": "2544773"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "अस्पताल",
+    "contacts": [
+      {
+        "name": "अखिल भारतीय आयु विज्ञान संस्थान",
+        "cont_personal_no": "2572999"
+      },
+      {
+        "name": "एम्स",
+        "cont_personal_no": "2573777"
+      },
+      {
+        "name": "मेकाहारा",
+        "cont_personal_no": "2890100"
+      },
+      {
+        "name": "जिला अस्पताल",
+        "cont_personal_no": "2583170"
+      },
+      {
+        "name": "एम.एम.आई",
+        "cont_personal_no": "249001"
+      },
+      {
+        "name": "मेडिशाईन",
+        "cont_personal_no": "2421856"
+      },
+      {
+        "name": "बालाजी सुपर स्पेश्लिस्ट",
+        "cont_personal_no": "6460595"
+      },
+      {
+        "name": "एस्कार्ट हार्ट  सेंटर",
+        "cont_personal_no": "4034659"
+      },
+      {
+        "name": "रामकृष्ण",
+        "cont_personal_no": "003300,3003301,3003302,3003303, 98271-34600"
+      },
+      {
+        "name": "सुयश हास्पिटल",
+        "cont_personal_no": "2575822"
+      },
+      {
+        "name": "लाईफवर्थ",
+        "cont_personal_no": "4060945"
+      },
+      {
+        "name": "सूर्योदय",
+        "cont_personal_no": "212055"
+      },
+      {
+        "name": "अरविंद नेत्रालय",
+        "cont_personal_no": "2537774"
+      },
+      {
+        "name": "डेंटल कालेज",
+        "cont_personal_no": "2263823"
+      },
+      {
+        "name": "आयुर्वेद कालेज",
+        "cont_personal_no": "2263396"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "रायपुर न.पा.नि.",
+    "contacts": [
+      {
+        "name": "श्री सौरभ कुमार",
+        "designation_name_hindi": "आयुक्त, नगर पालिका निगम",
+        "contact_resident": "2889600",
+        "cont_office_no": "2531014,2227395 "
+      },
+      {
+        "name": "श्री नेतराम चंद्राकर",
+        "designation_name_hindi": "जोन कमि. जोन क्र.-01",
+        "contact_resident": "-",
+        "cont_personal_no": "98262-32214",
+        "cont_office_no": "2593648"
+      },
+      {
+        "name": "डाॅ. आर.के. डोंगरे",
+        "designation_name_hindi": "जोन कमि. जोन क्र-02",
+        "contact_resident": "-",
+        "cont_personal_no": "93019-53221",
+        "cont_office_no": "4221226"
+      },
+      {
+        "name": "श्री प्रवीण गहलोत",
+        "designation_name_hindi": "जोन कमि. जोन क्र. -03",
+        "contact_resident": "-",
+        "cont_personal_no": "99774-24466",
+        "cont_office_no": "2427965"
+      },
+      {
+        "name": "श्री विनय मिश्रा",
+        "designation_name_hindi": "जोन कमि. जोन क्र-04",
+        "cont_personal_no": "93019-53234",
+        "cont_office_no": "2533836"
+      },
+      {
+        "name": "श्री चंदन शर्मा",
+        "designation_name_hindi": "जोन कमि. जोन क्र-05",
+        "cont_personal_no": "99299-02735",
+        "cont_office_no": "2229016"
+      },
+      {
+        "name": "श्री दिनेश कोसरिया",
+        "designation_name_hindi": "जोन कमि. जोन क्र.- 06",
+        "cont_personal_no": "76919-03630",
+        "cont_office_no": "2273248"
+      },
+      {
+        "name": "श्री विनोद पाण्डेय",
+        "designation_name_hindi": "जोन कमि. जोन क्र्र.-07",
+        "cont_personal_no": "94242-64100",
+        "cont_office_no": "2220038"
+      },
+      {
+        "name": "श्री अरूण ध्रुव",
+        "designation_name_hindi": "जोन कमि. जोन क्र.-08",
+        "cont_personal_no": "93291-02500",
+        "cont_office_no": "2575143"
+      },
+      {
+        "name": "श्री संतोष पांडेय",
+        "designation_name_hindi": "जोन कमि. जोन क्र्र.-09"
+      },
+      {
+        "name": "श्री अरूण कुमार साहू",
+        "designation_name_hindi": "जोन कमि. जोन क्र्र.-10",
+        "cont_personal_no": "93019-53222"
+      }
+    ]
+  },
+  {
+    "id":10,
+    "title":"रायपुर पुलिस",
+    "contacts":[
+        {
+            "name": "डाॅ. आनंद छाबडा",
+            "designation_name_hindi": "पुलिस महानिरीक्षक, रायपुर रंेज रायुपर",
+            "cug": "94791-91000",
+            "cont_office_no": "7714247101"
+        },
+        {
+            "name": "श्री अजय यादव एम-1",
+            "designation_name_hindi": "वरिष्ठ पुलिस अधीक्षक,",
+            "cug": "94791-91001",
+            "cont_office_no": "7712285004"
+        },
+        {
+            "name": "श्री लखनलाल पटेल एम-2",
+            "designation_name_hindi": "अति. पुलिस अधीक्षक, शहर",
+            "cug": "94791-912002",
+            "cont_personal_no": "70006-83006",
+            "cont_office_no": "7714247111"
+        },
+        {
+            "name": "श्री तारकेश्वर पटेल एम-3",
+            "designation_name_hindi": "अति. पुलिस अधीक्षक, ग्रामीण",
+            "cug": "94791-91003",
+            "cont_personal_no": "94094-78107",
+            "cont_office_no": "7714247156"
+        },
+        {
+            "name": "श्रीमति अमृता सोरी एम-4",
+            "designation_name_hindi": "अति. पुलिस अधी. आईयूसीएडब्ल",
+            "cug": "94791-91004",
+            "cont_personal_no": "97533-52974",
+            "cont_office_no": "7714040090"
+        },
+        {
+            "name": "श्री अभिषेक महेश्वरी एम-5",
+            "designation_name_hindi": "अति. पुलिस अधी. क्राईम",
+            "cug": "94791-91005",
+            "cont_personal_no": "90986-73147,87700-86557",
+            "cont_office_no": "7714247109"
+        },
+        {
+            "name": "श्री बी.आर.मंडावी एम-8",
+            "designation_name_hindi": "अ.पु.अ. यातायात",
+            "cug": "94791-91006",
+            "cont_personal_no": "94252-30491",
+            "cont_office_no": "4247138-4247108"
+        },
+        {
+            "name": "श्रीमति वर्षा मिश्रा",
+            "designation_name_hindi": "अति. पुलिस अधी. यातायात",
+            "cont_personal_no": "98279-02682"
+        },
+        {
+            "name": "नसर सिद्दीकी एम-7",
+            "designation_name_hindi": "सीएसपी सिविल लाईन",
+            "cug": "94791-91007",
+            "cont_personal_no": "94255-22705",
+            "cont_office_no": "7714247113"
+        },
+        {
+            "name": "श्री मनोज ध््राुव एम-8",
+            "designation_name_hindi": "सीएसपी पुरानी बस्ती",
+            "cug": "94791-91008",
+            "cont_personal_no": "98268-06636",
+            "cont_office_no": "7714247114"
+        },
+        {
+            "name": "श्री अंजनेय प्रभारी आई.पी.एस एम-9",
+            "designation_name_hindi": "सीएसपी, कोतवाली",
+            "cug": "94791-91009",
+            "cont_personal_no": "78368-10364",
+            "cont_office_no": "7714247115"
+        },
+        {
+            "name": "डाॅ. अंकित शर्मा प्र. आई.पी.एस. एम-10",
+            "designation_name_hindi": "सीएसपी, आजाद चैक",
+            "cug": "94791-91010",
+            "cont_personal_no": "70498-94960",
+            "cont_office_no": "7714247118"
+        },
+        {
+            "name": "श्री अक्षय कुमार प्र. आई.पी.एस एम-11",
+            "designation_name_hindi": "सीएसपी, उरला",
+            "cug": "94791-910011",
+            "cont_personal_no": "97051-03042",
+            "cont_office_no": "7714247116"
+        },
+        {
+            "name": "लालचंद मोहले एम-12",
+            "designation_name_hindi": "सीएसपी, माना",
+            "cug": "94791-91012",
+            "cont_personal_no": "99771-46100",
+            "cont_office_no": "7712418811"
+        },
+        {
+            "name": "विश्वदीपक त्रिपाठी एम-13",
+            "designation_name_hindi": "सीएसपी, नवा रायपुर",
+            "cug": "94791-91013",
+            "cont_personal_no": "94242-59340",
+            "cont_office_no": "7712972821"
+        },
+        {
+            "name": "श्री टी.सी. टाटिया",
+            "designation_name_hindi": "डीएसपी, क्राईम",
+            "cug": "94791-91014",
+            "cont_personal_no": "78988-50777",
+            "cont_office_no": "7714247109"
+        },
+        {
+            "name": "श्री जे.पी.एन.सिंह",
+            "designation_name_hindi": "उप पुलिस अधी. मुख्यालय",
+            "cug": "94791-91015",
+            "cont_personal_no": "94255-37867",
+            "cont_office_no": "7714265659"
+        },
+        {
+            "name": "श्री एम.एस.चंद्रा",
+            "designation_name_hindi": "डीएसपी, पुलिस लाईन",
+            "cug": "94791-91016",
+            "cont_personal_no": "94252-46048"
+        },
+        {
+            "name": "श्री एस.एस. विंध्यराज",
+            "designation_name_hindi": "उप पुलिस अधी. यातायात",
+            "cug": "94791-91017",
+            "cont_personal_no": "94077-75006"
+        },
+        {
+            "name": "श्री सतीश ठाकुर",
+            "designation_name_hindi": "उप पुलिस अधी., यातायात",
+            "cug": "94791-91018",
+            "cont_personal_no": "94255-68413",
+            "cont_office_no": "7714247119"
+        },
+        {
+            "name": "टी.सी टाटीया एम-19",
+            "designation_name_hindi": "उपुअ. अजाक",
+            "cug": "94791-91019"
+        },
+        {
+            "name": "श्री डीएसपी एम-20",
+            "designation_name_hindi": "उप पुलिस अधी., आईयूसीएडब्लू",
+            "cug": "94791-91020"
+        },
+        {
+            "name": "श्री रमाकांत साहू",
+            "designation_name_hindi": "प्रभारी साईबर सेल",
+            "cont_personal_no": "94252-62002",
+            "cont_office_no": "7714247109"
+        },
+        {
+            "name": "श्री आशिष शुक्ला",
+            "designation_name_hindi": "प्रभारी जिला विशेष शाखा",
+            "cug": "94791-91098",
+            "cont_personal_no": "94242-86830",
+            "cont_office_no": "7714247196"
+        },
+        {
+            "name": "श्री एल.आर. चैहान",
+            "designation_name_hindi": "सीएसपी आईयूसीएडब्लू",
+            "cont_personal_no": "94061-41043"
+        },
+        {
+            "name": "श्रीमति मीता पवार",
+            "designation_name_hindi": "सीएसपी आईयूसीएडब्लू",
+            "cont_personal_no": "94252-62395"
+        },
+        {
+            "name": "श्रीमति कविता ठाकुर",
+            "designation_name_hindi": "सीएसपी आईयूसीएडब्लू",
+            "cont_personal_no": "91318-48259"
+        },
+        {
+            "name": "सउनि भगवती वर्मा",
+            "designation_name_hindi": "कंटोल रूम",
+            "cug": "94791-91099",
+            "cont_personal_no": "93010-54930,7714247138",
+            "cont_office_no": "4287100"
+        },
+        {
+            "name": "श्री चंद्रकांत तिवारी",
+            "designation_name_hindi": "रक्षित निरीक्षक",
+            "cug": "94791-91027",
+            "cont_personal_no": "94061-95055",
+            "cont_office_no": "7714247117"
+        },
+        {
+            "name": "आर.के. मिश्रा निरी.",
+            "designation_name_hindi": "थाना प्रभारी सिविल लाईन",
+            "cug": "94791-91028",
+            "cont_personal_no": "94252-44662",
+            "cont_office_no": "771424-7123"
+        },
+        {
+            "name": "आर.के. पात्रे निरी.",
+            "designation_name_hindi": "थाना प्रभारी कोतवाली",
+            "cug": "94791-91029",
+            "cont_personal_no": "94064-73529",
+            "cont_office_no": "4247121"
+        },
+        {
+            "name": "विजय कुमार यादव नि.",
+            "designation_name_hindi": "थाना प्रभारी गंज",
+            "cug": "94791-91030",
+            "cont_personal_no": "62612-97720",
+            "cont_office_no": "4247121"
+        },
+        {
+            "name": "संजय पुंढिर निरी.",
+            "designation_name_hindi": "थाना प्रभारी खमतराई",
+            "cug": "94791-91031",
+            "cont_personal_no": "99938-56688",
+            "cont_office_no": "4247131"
+        },
+        {
+            "name": "अमित तिवारी निरी.,",
+            "designation_name_hindi": "थाना प्रभारी, उरला",
+            "cug": "94791-91032",
+            "cont_personal_no": "94241-45796",
+            "cont_office_no": "4247132"
+        },
+        {
+            "name": "भरतलाल बेरठ,",
+            "designation_name_hindi": "थाना प्रभारी, आमानाका",
+            "cug": "94791-91033",
+            "cont_personal_no": "94242-97968",
+            "cont_office_no": "2105000"
+        },
+        {
+            "name": "गौतमचंद गावडे",
+            "designation_name_hindi": "थाना प्रभारी सरस्वती नगर",
+            "cug": "94791-91034",
+            "cont_personal_no": "75871-04340",
+            "cont_office_no": "4045100"
+        },
+        {
+            "name": "अश्वनी राठौर निरी.",
+            "designation_name_hindi": "थाना प्रभारी आजाद चैक",
+            "cug": "94791-91035",
+            "cont_personal_no": "76949-09900",
+            "cont_office_no": "4247128"
+        },
+        {
+            "name": "राजेश सिंह",
+            "designation_name_hindi": "थाना प्रभारी पुरानी बस्ती",
+            "cug": "94791-91036",
+            "cont_personal_no": "99071-28587",
+            "cont_office_no": "4247127"
+        },
+        {
+            "name": "संजीव मिश्रा",
+            "designation_name_hindi": "थाना प्रभारी टिकरापारा",
+            "cug": "94791-91037",
+            "cont_personal_no": "94252-44446",
+            "cont_office_no": "4247136"
+        },
+        {
+            "name": "याकूब मेमन",
+            "designation_name_hindi": "थाना प्रभारी पंडरी",
+            "cug": "94791-91038",
+            "cont_personal_no": "34255-99786",
+            "cont_office_no": "4247124"
+        },
+        {
+            "name": "यदुमणि सिदार",
+            "designation_name_hindi": "थाना प्रभारी, मौदहापारा",
+            "cug": "94791-91039",
+            "cont_personal_no": "94241-50247",
+            "cont_office_no": "4247139"
+        },
+        {
+            "name": "रविकांत तिवारी,",
+            "designation_name_hindi": "थाना प्रभारी, गुढियारी",
+            "cug": "94791-91040",
+            "cont_personal_no": "94077-05300",
+            "cont_office_no": "4283232"
+        },
+        {
+            "name": "विनित दुबे निरी.",
+            "designation_name_hindi": "थाना प्रभारी, तेलीबांधा",
+            "cug": "94791-94041",
+            "cont_personal_no": "76940-56563",
+            "cont_office_no": "4247130"
+        },
+        {
+            "name": "के.के.बाजपेयी",
+            "designation_name_hindi": "थाना प्रभारी, गोलबाजार",
+            "cug": "94791-91042",
+            "cont_office_no": "4247135"
+        },
+        {
+            "name": "योगिता खापर्डे",
+            "designation_name_hindi": "थाना प्रभारी डी.डी. नगर",
+            "cug": "94791-91044",
+            "cont_personal_no": "98262-76405",
+            "cont_office_no": "4247140"
+        },
+        {
+            "name": "राजेश देवदास",
+            "designation_name_hindi": "थाना प्रभारी देवेन्द्र नगर",
+            "cug": "94791-91045",
+            "cont_personal_no": "72248-05927",
+            "cont_office_no": "4247125"
+        },
+        {
+            "name": "विशाल कुजुर निरी.",
+            "designation_name_hindi": "थाना प्रभारी न्यू राजेन्द्र नगर",
+            "cug": "94791-91046",
+            "cont_personal_no": "75878-46343",
+            "cont_office_no": "4247126"
+        },
+        {
+            "name": "कविता धु्रर्वे",
+            "designation_name_hindi": "थाना प्रभारी अजाक",
+            "cug": "94791-91683",
+            "cont_office_no": "4247120"
+        },
+        {
+            "name": "मंजूलता राठौर",
+            "designation_name_hindi": "थाना प्रभारी महिला",
+            "cug": "94791-91048",
+            "cont_personal_no": "94255-41256",
+            "cont_office_no": "4247133"
+        },
+        {
+            "name": "निरी. पारूल अग्रवाल",
+            "designation_name_hindi": "थाना प्रभारी राखी",
+            "cug": "94791-91049",
+            "cont_personal_no": "98261-26952",
+            "cont_office_no": "7712121508"
+        },
+        {
+            "name": "दुर्गेश रावटे",
+            "designation_name_hindi": "थाना प्रभारी माना",
+            "cug": "94791-91050",
+            "cont_personal_no": "62671-16889",
+            "cont_office_no": "771225037"
+        },
+        {
+            "name": "राजेन्द्र दिवान",
+            "designation_name_hindi": "थाना प्रभारी मंदिर हसौद",
+            "cug": "94791-91051",
+            "cont_personal_no": "75877-82320",
+            "cont_office_no": "7712101903"
+        },
+        {
+            "name": "एल.डी. दिवान",
+            "designation_name_hindi": "थाना प्रभारी आरंग",
+            "cug": "94791-91052",
+            "cont_personal_no": "93402-24776",
+            "cont_office_no": "258235"
+        },
+        {
+            "name": "बोधन साहू",
+            "designation_name_hindi": "थाना प्रभारी अभनपुर",
+            "cug": "94791-91053",
+            "cont_personal_no": "93400-48047",
+            "cont_office_no": "2774228"
+        },
+        {
+            "name": "निरी. नरेन्द्र बंछोर",
+            "designation_name_hindi": "थाना प्रभारी धरसींवा",
+            "cug": "94791-91054",
+            "cont_personal_no": "96173-44133",
+            "cont_office_no": "21268225"
+        },
+        {
+            "name": "शरद कुमार चंद्रा",
+            "designation_name_hindi": "थाना प्रभारी तिल्दा नेवरा",
+            "cug": "94791-91056",
+            "cont_personal_no": "83195-30620",
+            "cont_office_no": "2123307"
+        },
+        {
+            "name": "निरी. नितेश ठाकुर",
+            "designation_name_hindi": "थाना प्रभारी खरोरा",
+            "cug": "94791-91057",
+            "cont_personal_no": "78578-46343",
+            "cont_office_no": "7721233707"
+        },
+        {
+            "name": "निरी. कृष्णचंद सिदार",
+            "designation_name_hindi": "थाना प्रभारी गोबरा नवापारा",
+            "cug": "94791-91067",
+            "cont_personal_no": "94064-54912",
+            "cont_office_no": "7720285332"
+        },
+        {
+            "name": "निरी. बृजेश तिवारी",
+            "designation_name_hindi": "थाना प्रभारी विधान सभा",
+            "cug": "94791-91079",
+            "cont_personal_no": "94242-90979",
+            "cont_office_no": "7701233799"
+        },
+        {
+            "name": "लक्ष्मी प्रसाद जायसवाल",
+            "designation_name_hindi": "थाना प्रभारी कबीर नगर",
+            "cug": "94791-91283",
+            "cont_personal_no": "94791-49933",
+            "cont_office_no": "7712283760"
+        },
+        {
+            "name": "निरी. कमला पुसाम",
+            "designation_name_hindi": "थाना प्रभारी मुजगहन",
+            "cug": "94791-91282"
+        },
+        {
+            "name": "ममता शर्मा अली",
+            "designation_name_hindi": "थाना प्रभारी खम्हारडीह",
+            "cug": "94791-91549",
+            "cont_personal_no": "97704-46245"
+        },
+        {
+            "name": "पीर मोहम्मद",
+            "designation_name_hindi": "चैकी प्रभारी कांशीराम नगर (थाना तेलीबांधा)",
+            "cont_personal_no": "94255-96272"
+        },
+        {
+            "name": "उ.नि. शेराज खान",
+            "designation_name_hindi": "चैकी प्रभारी रामनगर (थाना गुढियारी)",
+            "cug": "94791-91705"
+        },
+        {
+            "name": "उ.नि. डी.डी. कोसले",
+            "designation_name_hindi": "चैकी प्रभारी  सिलियारी (थाना धरसींवा)",
+            "cug": "94791-91706",
+            "cont_personal_no": "73540-09400"
+        },
+        {
+            "name": "प्र.आर.भगतराम साहू",
+            "designation_name_hindi": "चैकी प्रभारी विधायक विश्राम गृह (थाना कोतवाली)",
+            "cont_personal_no": "98261-92694"
+        },
+        {
+            "name": "उ.नि. रामनारायण ध्रुव",
+            "designation_name_hindi": "चैकी प्रभारी ताज नगर (थाना सिविल  लाईन)",
+            "cont_personal_no": "98261-28975"
+        },
+        {
+            "name": "सउनि. शिवकुमार साहू",
+            "designation_name_hindi": "चैकी प्रभारी राजातालाब,(सिविल लाईन)",
+            "cont_personal_no": "79742-99469",
+            "cont_office_no": "94792-05979"
+        },
+        {
+            "name": "सोहन लाल सिंहा",
+            "designation_name_hindi": "पुलिस सहायता केंद्र बस स्टैण्ड (थाना पण्डरी)",
+            "cug": "94791-42797"
+        },
+        {
+            "name": "अशोक शर्मा",
+            "designation_name_hindi": "चैकी प्रभारी सड्डू (विधानसभा)",
+            "cont_personal_no": "99262-09990",
+            "cont_office_no": " "
+        },
+        {
+            "name": "उपनिरीक्षक",
+            "designation_name_hindi": "चैकी प्रभारी बंजारी (थाना खमतराई)",
+            "cont_personal_no": "76106-11101"
+        },
+        {
+            "name": "मंशाराम ध्रुव",
+            "designation_name_hindi": "चैकी प्रभारी मेकाहारा ( मौदहापारा)",
+            "cug": "75877-77338",
+            "cont_personal_no": "99261-69928"
+        },
+        {
+            "name": "नारदराम बंजारे",
+            "designation_name_hindi": "चैकी प्रभारी चंपारण (थाना अभनपुर)",
+            "cont_personal_no": "94060-26058"
+        },
+        {
+            "name": "उनि. सुभाष पवार",
+            "designation_name_hindi": "चैकी प्रभारी सिलतरा (थाना धरसींवा)",
+            "cont_personal_no": "70000-81003"
+        },
+        {
+            "name": "सउनि.कृपाशंकर चैहान.",
+            "designation_name_hindi": "चैकी न्यायालय रायपुर (सिविललाईन)",
+            "cont_personal_no": "96692-17323"
+        }
+    ]
+  },
+  {
+  	"id":11,
+  	"title":"न्यायिक अधिकारी",
+  	"contacts":[
+        {
+           "name": "श्री राम कुमार तिवारी",
+            "designation_name_hindi": "जिला एवं सत्र न्यायाधीश, रायपुर।",
+            "cug": "-",
+            "cont_personal_no": "94255.40526",
+            "cont_office_no": "0771-2426742"
+        },
+        {
+           "name": "श्री विजय कुमार होता",
+            "designation_name_hindi": "विशेष न्यायाधीश एट्रोसिटीज, रायपुर",
+            "cug": "-",
+            "cont_personal_no": "94255.61113",
+            "cont_office_no": "0771-2431845"
+        },
+        {
+           "name": "श्री सुनील कुमार नंदे",
+            "designation_name_hindi": "विशेष न्यायाधीश, (सी.बी.आई.) रायपुर",
+            "cug": "-",
+            "cont_personal_no": "98279.39457",
+            "cont_office_no": "0771-2430038"
+        },
+        {
+           "name": "श्रीमती पूजा जायसवाल",
+            "designation_name_hindi": "अति. जिला एवं सत्र न्यायाधीश, फास्ट ट्रेक कोर्ट विशेष न्यायाधीश, रायपुर।",
+            "cug": "-",
+            "cont_personal_no": "94062.90182",
+            "cont_office_no": "0771-2420017"
+        },
+        {
+           "name": "श्री आनंद प्रकाश दीक्षित",
+            "designation_name_hindi": "अति. जिला एवं सत्र न्यायाधीश, रायपुर।",
+            "cug": "-",
+            "cont_personal_no": "94256.60099",
+            "cont_office_no": "-"
+        },
+        {
+           "name": "श्री राजीव कुमार",
+            "designation_name_hindi": "अति. जिला एवं सत्र न्यायाधीश, प्रथम फास्ट ट्रेक कोर्ट विशेष न्यायाधीश, रायपुर।",
+            "cug": "-",
+            "cont_personal_no": "9111719001",
+            "cont_office_no": "-"
+        },
+        {
+           "name": "कु. राधिका सैनी",
+            "designation_name_hindi": "अति. जिला एवं सत्र न्यायाधीश, द्वितीय फास्ट ट्रेक कोर्ट विशेष न्यायाधीश, रायपुर।",
+            "cug": "-",
+            "cont_personal_no": "9893267505",
+            "cont_office_no": "-"
+        },
+        {
+           "name": "श्रीमती लीना अग्रवाल",
+            "designation_name_hindi": "प्रथम अपर जिला एवं  सत्र न्यायाधीश, रायपुर।",
+            "cug": "-",
+            "cont_personal_no": "98264.90543",
+            "cont_office_no": "-"
+        },
+        {
+           "name": "श्रीमती शोभना कोष्टा",
+            "designation_name_hindi": "द्वितीय अपर जिला एवं सत्र न्यायाधीश, रायपुर।",
+            "cug": "-",
+            "cont_personal_no": "83198.53905",
+            "cont_office_no": "-"
+        },
+        {
+           "name": "श्रीमती प्रतिभा वर्मा",
+            "designation_name_hindi": "तृतीय अपर जिला एवं  सत्र न्यायाधीश, रायपुर।",
+            "cug": "-",
+            "cont_personal_no": "98278.41433",
+            "cont_office_no": "-"
+        },
+        {
+           "name": "श्री विवेक कुमार वर्मा",
+            "designation_name_hindi": "चतुर्थ अपर जिला एवं  सत्र न्यायाधीश, रायपुर।",
+            "cug": "-",
+            "cont_personal_no": "94252.27053",
+            "cont_office_no": "-"
+        },
+        {
+           "name": "श्रीमती सरिता दास",
+            "designation_name_hindi": "पंचम अपर जिला एवं  सत्र न्यायाधीश, रायपुर।",
+            "cug": "-",
+            "cont_personal_no": "98279.08074",
+            "cont_office_no": "-"
+        },
+        {
+           "name": "श्री बलाराम साहू",
+            "designation_name_hindi": "षष्ठम अपर जिला एवं  सत्र न्यायाधीश, रायपुर।",
+            "cug": "-",
+            "cont_personal_no": "99261.79235",
+            "cont_office_no": "-"
+        },
+        {
+           "name": "श्री राजेन्द्र कुमार वर्मा",
+            "designation_name_hindi": "अष्ठम अपर जिला एवं  सत्र न्यायाधीश, रायपुर।",
+            "cug": "-",
+            "cont_personal_no": "94255.97065",
+            "cont_office_no": "-"
+        },
+        {
+           "name": "श्री अनिल पाण्डेय",
+            "designation_name_hindi": "दशम अपर जिला एवं  सत्र न्यायाधीश, रायपुर।",
+            "cug": "-",
+            "cont_personal_no": "94792.09300,94252.02000",
+            "cont_office_no": "-"
+        },
+        {
+           "name": "श्री सुमित कपूर",
+            "designation_name_hindi": "एकादश अपर जिला एवं सत्र न्यायाधीश, रायपुर।",
+            "cug": "-",
+            "cont_personal_no": "90098.44898",
+            "cont_office_no": "-"
+        },
+        {
+           "name": "श्री विक्रम प्रताप चंद्रा",
+            "designation_name_hindi": "द्वादश अपर जिला एवं  सत्र न्यायाधीश, रायपुर।",
+            "cug": "-",
+            "cont_personal_no": "93004.13737",
+            "cont_office_no": "-"
+        },
+        {
+           "name": "श्री राकेश कुमार वर्मा",
+            "designation_name_hindi": "प्रथम अतिरिक्त जिला एवं सत्र न्यायाधीश, के प्रथम अति न्यायाधीश, रायपुर।",
+            "cug": "-",
+            "cont_personal_no": "94242.42870",
+            "cont_office_no": "-"
+        },
+        {
+           "name": "श्री सुरेश जून",
+            "designation_name_hindi": "प्रथम अतिरिक्त जिला न्यायाधीश के द्वितीय अति. न्यायाधीश, रायपुर।",
+            "cug": "-",
+            "cont_personal_no": "99920.16930",
+            "cont_office_no": "-"
+        },
+        {
+           "name": "श्री भूपेन्द्र कुमार वासनीकर",
+            "designation_name_hindi": "मुख्य न्यायिक मजिस्ट्रेट, रायपुर",
+            "cug": "-",
+            "cont_personal_no": "93404.94018",
+            "cont_office_no": "-"
+        },
+        {
+           "name": "श्री पवन कुमार अग्रवाल",
+            "designation_name_hindi": "द्वितीय व्यवहार न्यायाधीश वर्ग-एक, रायपुर।",
+            "cug": "-",
+            "cont_personal_no": "81095.23000",
+            "cont_office_no": "-"
+        },
+        {
+           "name": "श्री पंकज आलोक तिर्की",
+            "designation_name_hindi": "तृतीय व्यवहार न्यायाधीश वर्ग-एक, रायपुर",
+            "cug": "-",
+            "cont_personal_no": "94255.27211",
+            "cont_office_no": "-"
+        },
+        {
+           "name": "श्री ओम प्रकाश साहू",
+            "designation_name_hindi": "चतुर्थ व्यवहार न्यायाधीश वर्ग-एक, रायपुर",
+            "cug": "-",
+            "cont_personal_no": "79875.53831",
+            "cont_office_no": "-"
+        },
+        {
+           "name": "श्री विजेन्द्र सोनवनी ",
+            "designation_name_hindi": "पंचम व्यवहार न्यायाधीश वर्ग-एक, एवं विशेष रेल्वे मजिस्ट्रेट, रायपुर",
+            "cug": "-",
+            "cont_personal_no": "97701.21366",
+            "cont_office_no": "-"
+        },
+        {
+           "name": "श्री सुमित कुमार हर्षयाना",
+            "designation_name_hindi": "षष्ठम व्यवहार न्यायाधीश वर्ग-एक एवं प्रधान न्यायाधीश, किशोर न्याय बोर्ड, माना, रायपुर",
+            "cug": "-",
+            "cont_personal_no": "75878.37422",
+            "cont_office_no": "-"
+        },
+        {
+           "name": "डाॅ. सुमित कुमार सोनी",
+            "designation_name_hindi": "सप्तम व्यवहार न्यायाधीश वर्ग-एक, रायपुर ",
+            "cug": "-",
+            "cont_personal_no": "98271.85013",
+            "cont_office_no": "-"
+        },
+        {
+           "name": "श्री जनक कुमार हिडको, ",
+            "designation_name_hindi": "अष्ठम व्यवहार न्यायाधीश वर्ग-एक, रायपुर",
+            "cug": "-",
+            "cont_personal_no": "87188.52824",
+            "cont_office_no": "-"
+        },
+        {
+           "name": "श्री गिरिवर सिंह राजपुत",
+            "designation_name_hindi": "प्रथम व्यवहार न्यायाधीश वर्ग-दो, रायपुर",
+            "cug": "-",
+            "cont_personal_no": "94249.39344",
+            "cont_office_no": "-"
+        },
+        {
+           "name": "श्री नीरज श्रीवास्तव",
+            "designation_name_hindi": "द्वितीय व्यवहार न्यायाधीश वर्ग-दो, रायपुर",
+            "cug": "-",
+            "cont_personal_no": "97552.99477",
+            "cont_office_no": "-"
+        },
+        {
+           "name": "कु. मंजूषा टोप्पो",
+            "designation_name_hindi": "तृतीय व्यवहार न्यायाधीश वर्ग-दो, रायपुर",
+            "cug": "-",
+            "cont_personal_no": "95843.70075",
+            "cont_office_no": "-"
+        },
+        {
+           "name": "कु. रूपल अग्रवाल",
+            "designation_name_hindi": "चतुर्थ व्यवहार न्यायाधीश वर्ग-दो, रायपुर",
+            "cug": "-",
+            "cont_personal_no": "90982.48420",
+            "cont_office_no": "-"
+        },
+        {
+           "name": "कु. नम्रता नोरगे ",
+            "designation_name_hindi": "पंचम व्यवहार न्यायाधीश वर्ग-दो, रायपुर",
+            "cug": "-",
+            "cont_personal_no": "96914.60603",
+            "cont_office_no": "-"
+        },
+        {
+           "name": "कु. प्रिती नागवंशी",
+            "designation_name_hindi": "सप्तम व्यवहार न्यायाधीश वर्ग-दो, रायपुर",
+            "cug": "-",
+            "cont_personal_no": "89822.98578",
+            "cont_office_no": "-"
+        },
+        {
+           "name": "श्रीमती कल्पना भगत ",
+            "designation_name_hindi": "अष्ठम व्यवहार न्यायाधीश वर्ग-दो रायपुर ",
+            "cug": "-",
+            "cont_personal_no": "99772.44781",
+            "cont_office_no": "-"
+        },
+        {
+           "name": "श्री ईशान व्यास",
+            "designation_name_hindi": "नवम व्यवहार न्यायाधीश वर्ग-दो, रायपुर",
+            "cug": "-",
+            "cont_personal_no": "99676.81674",
+            "cont_office_no": "-"
+        },
+        {
+           "name": "श्री राहुल सराफ  ",
+            "designation_name_hindi": "दशम व्यवहार न्यायाधीश वर्ग-दो, रायपुर",
+            "cug": "-",
+            "cont_personal_no": "73891.11405",
+            "cont_office_no": "-"
+        },
+        {
+           "name": "श्री सत्यानंद प्रसाद, ",
+            "designation_name_hindi": "एकादश व्यवहार न्यायाधीश वर्ग-दो, रायपुर",
+            "cug": "-",
+            "cont_personal_no": "96171.76836",
+            "cont_office_no": "-"
+        },
+        {
+           "name": "श्री दीपक कुमार शर्मा",
+            "designation_name_hindi": "द्वादश व्यवहार न्यायाधीश वर्ग-दो, रायपुर",
+            "cug": "-",
+            "cont_personal_no": "93995.33250",
+            "cont_office_no": "-"
+        },
+        {
+           "name": "कु. चेतना ठाकुर",
+            "designation_name_hindi": "त्रयोदश व्यवहार न्यायाधीश वर्ग-दो, रायपुर ",
+            "cug": "-",
+            "cont_personal_no": "99813.01470",
+            "cont_office_no": "-"
+        },
+        {
+           "name": "श्री कृष्ण मुरारी शर्मा,",
+            "designation_name_hindi": "चतुर्थदश व्यवहार न्यायाधीश वर्ग-दो, रायपुर ",
+            "cug": "-",
+            "cont_personal_no": "95847.77660",
+            "cont_office_no": "-"
+        },
+        {
+           "name": "श्री आशीष भगत, ",
+            "designation_name_hindi": "पंचदश व्यवहार न्यायाधीश वर्ग-दो, रायपुर",
+            "cug": "-",
+            "cont_personal_no": "79879.65773",
+            "cont_office_no": "-"
+        },
+        {
+           "name": "श्रीमती मीनाक्षी नाग, ",
+            "designation_name_hindi": "षष्ठदश व्यवहार न्यायाधीश वर्ग-दो, रायपुर।",
+            "cug": "-",
+            "cont_personal_no": "79872.15554",
+            "cont_office_no": "-"
+        },
+        {
+           "name": "कु. संजूलता देवांगन, ",
+            "designation_name_hindi": "सप्तदश व्यवहार न्यायाधीश वर्ग-दो, रायपुर",
+            "cug": "73893.92144",
+            "cont_personal_no": "-",
+            "cont_office_no": "-"
+        },
+        {
+           "name": "श्री अंशुल मिंज,",
+            "designation_name_hindi": "अष्टदश व्यवहार न्यायाधीश वर्ग-दो, रायपुर",
+            "cug": "-",
+            "cont_personal_no": "81031.77448",
+            "cont_office_no": "-"
+        },
+        {
+           "name": "श्री विरेन्द्र सिंह,",
+            "designation_name_hindi": "नवदश व्यवहार न्यायाधीश वर्ग-दो, रायपुर",
+            "cug": "-",
+            "cont_personal_no": "98271.99792",
+            "cont_office_no": "-"
+        },
+        {
+           "name": "श्री हिमांशु आर्य,",
+            "designation_name_hindi": "प्रथम व्यवहार न्यायाधीश वर्ग-दो के सप्तम अति. न्यायाधीश, रायपुर",
+            "cug": "-",
+            "cont_personal_no": "96505..77649",
+            "cont_office_no": "-"
+        },
+        {
+           "name": "श्रीमती कंचनलता आचला,",
+            "designation_name_hindi": "व्यवहार न्यायाधीश वर्ग-दो, तिल्दा",
+            "cug": "-",
+            "cont_personal_no": "79875.99929",
+            "cont_office_no": "-"
+        },
+        {
+           "name": "श्री विवेक कुमार नेताम",
+            "designation_name_hindi": "व्यवहार न्यायाधीश वर्ग-दो, राजिम",
+            "cug": "-",
+            "cont_personal_no": "96919.44016",
+            "cont_office_no": "-"
+        },
+        {
+           "name": "श्री अगम कुमार कश्यप",
+            "designation_name_hindi": "अतिरिक्त जिला एवं सत्र न्यायाधीश, गरियाबंद",
+            "cug": "-",
+            "cont_personal_no": "99815.82046",
+            "cont_office_no": "-"
+        },
+        {
+           "name": "श्री राजभान सिंह,",
+            "designation_name_hindi": "अतिरिक्त जिला एवं सत्र न्यायाधीश, फास्ट टेªक विशेष न्यायाधीश, गरियाबंद",
+            "cug": "-",
+            "cont_personal_no": "97549.80478",
+            "cont_office_no": "-"
+        },
+        {
+           "name": "श्रीमती संजया रात्रे,",
+            "designation_name_hindi": "व्यवहार न्यायाधीश वर्ग-1/मुख्य न्यायिक मजिस्ट्रेट, गरियाबंद",
+            "cug": "-",
+            "cont_personal_no": "94241.72312",
+            "cont_office_no": "-"
+        },
+        {
+           "name": "कु. खिलेश्वरी सिन्हा,",
+            "designation_name_hindi": "व्यवहार न्यायाधीश वर्ग-2, देवभोग",
+            "cug": "-",
+            "cont_personal_no": "80852.73749",
+            "cont_office_no": "-"
+        },
+        {
+           "name": "न्यायालय अधीक्षक",
+            "cont_personal_no": "0771.2426742"
+        },
+        {
+           "name": "कम्प्यूटर कक्ष",
+            "cont_personal_no": "0771-2445357 "
+        },
+        {
+           "name": "फैक्स मशीन",
+            "cont_personal_no": "0771-2445457"
+        }
+    ]
+  }
+]

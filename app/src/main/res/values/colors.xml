@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#3e1b85</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#000052</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="gray_700">#5B5B5B</color>
+    <color name="gray_500">#797C7C</color>
+    <color name="gray_300">#CECACA</color>
+    <color name="gray_100">#F1F1F1</color>
+    <color name="gray_bg">#e0e0e0</color>
+    <color name="gray_border">#828282</color>
+    <color name="blue">#2196F3</color>
+    <color name="main">#000052</color>
+    <color name="bg">#f5f5f5</color>
+    <color name="colorWhite">#FCFCFD</color>
+    <color name="colorBlack">#000706</color>
+    <color name="colorDarkGray">#797C7C</color>
+    <color name="colorActionBar">#001534</color>
+
+    <color name="colorGreen">#116311</color>
+    <color name="colorGreenlight">#3DAC3D</color>
+    <color name="colorBlue">#1986D8</color>
+    <color name="colorMaroon">#83090D</color>
+    <color name="colorSkyBlue">#14758E</color>
+    <color name="colorRed">#C82F23</color>
+    <color name="colorOrange">#E88112</color>
+    <color name="color_light_grey">#CECACA</color>
+    <color name="col_new_green">#279067</color>
+    <color name="col_new_black">#5B5B5B</color>
+    <color name="col_new_grey">#D1E8E0</color>
+    <color name="col_new_light_grey">#F1F1F1</color>
+    <color name="bg_1">#b9e0e9</color>
+    <color name="bg_2">#ffe27c</color>
+    <color name="zaffre">#0818A8</color>
+    <color name="orange">#FF5733</color>
+    <color name="seachell">#FFF5EE</color>
+    <color name="calm_green">#f2f7f2</color>
+    <color name="PastelPink">#F3E5F5</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="muted_text">#888888</color>
+    <color name="yellow_highlight">#FFD42E</color>
+    <!-- Pastel backgrounds -->
+    <color name="pastel_profile">#E0F7FA</color>       <!-- Profile -->
+    <color name="pastel_news">#FFF3E0</color>          <!-- Important News -->
+    <color name="pastel_rules">#E8F5E9</color>         <!-- Rules -->
+    <color name="pastel_circulars">#F3E5F5</color>     <!-- Circulars -->
+    <color name="pastel_vehicle">#FFF9C4</color>
+</resources>

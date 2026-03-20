@@ -1,0 +1,289 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".PoliceLoginFragment">
+
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scrollbars="vertical"
+        android:nestedScrollingEnabled="true"
+        android:fillViewport="true"
+        >
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="100dp"
+            android:paddingLeft="16dp"
+            android:paddingRight="16dp"
+            android:paddingTop="16dp"
+            >
+
+            <!-- ✅ This should not be inside a TextInputLayout -->
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/login_header"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="5dp"
+                android:drawableLeft="@drawable/policeman_icon"
+                android:text="यदि आप पुलिस अधिकारी हैं, तो पंजीकृत मोबाइल नंबर से लॉगिन करें"
+                android:textColor="@color/black"
+                android:textSize="@dimen/text_size_xs"
+                android:textStyle="bold"
+                android:drawablePadding="8dp"
+
+
+                />
+
+            <!-- ✅ Valid TextInputLayout block -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="10 अंको का मोबाइल नंबर दर्ज करें"
+                app:boxBackgroundMode="filled"
+                app:boxStrokeColor="@color/black"
+                app:counterEnabled="true"
+                app:counterMaxLength="10"
+                app:endIconMode="clear_text"
+                app:hintAnimationEnabled="true"
+                app:hintTextColor="@color/colorBlue"
+                app:startIconDrawable="@drawable/baseline_call_24">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/txt_userId"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:backgroundTint="@color/white"
+                    android:inputType="phone"
+                    android:maxLength="10"
+                    android:singleLine="true"
+                    android:longClickable="false"
+                    android:textIsSelectable="false"
+                    android:textColor="@color/black"
+                    android:textSize="@dimen/text_size_xs" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+
+            <LinearLayout
+                android:id="@+id/ll_login"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:gravity="center_horizontal"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="पासवर्ड दर्ज करें"
+                    app:boxBackgroundMode="filled"
+                    app:boxStrokeColor="@color/black"
+                    app:endIconMode="password_toggle"
+                    app:hintAnimationEnabled="true"
+                    app:hintTextColor="@color/colorBlue"
+                    app:startIconDrawable="@drawable/ic_pass">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/txt_userPass"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:backgroundTint="@color/white"
+                        android:inputType="textPassword"
+                        android:maxLength="64"
+                        android:singleLine="true"
+                        android:longClickable="false"
+                        android:textIsSelectable="false"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/text_size_xs" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_login"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:backgroundTint="@color/zaffre"
+                    android:text="लॉगिन करें"
+                    android:textColor="@color/colorWhite"
+                    android:textSize="@dimen/text_size_x"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="320dp"
+                    />
+
+                <com.google.android.material.textview.MaterialTextView
+
+                    android:id="@+id/reset_password"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_margin="10dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:gravity="center_horizontal"
+                    android:text="पासवर्ड पुनः प्राप्त करें"
+                    android:textAlignment="center"
+                    android:textColor="@color/colorBlue"
+                    android:textSize="@dimen/text_size_xs"
+                    android:textStyle="bold" />
+
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/ll_otp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:gravity="center_horizontal"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <com.google.android.material.textview.MaterialTextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="5sp"
+                    android:text="वेरिफिकेशन कोड"
+                    android:textColor="@color/black"
+                    android:textSize="@dimen/text_size_xs"
+                    android:textStyle="bold" />
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="वेरिफिकेशन कोड दर्ज करें"
+                    app:boxBackgroundMode="filled"
+                    app:boxStrokeColor="@color/black"
+                    app:endIconMode="clear_text"
+                    app:hintAnimationEnabled="true"
+                    app:hintTextColor="@color/colorBlue"
+                    app:startIconDrawable="@drawable/otp">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/txt_userOTP"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:backgroundTint="@color/white"
+                        android:inputType="number"
+                        android:maxLength="6"
+                        android:longClickable="false"
+                        android:textIsSelectable="false"
+                        android:singleLine="true"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/text_size_l" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_verify"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:backgroundTint="@color/zaffre"
+                    android:text="आगे बढ़ें"
+                    android:textColor="@color/colorWhite"
+                    android:textSize="@dimen/text_size_x"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="320dp"
+                    />
+
+                <com.google.android.material.textview.MaterialTextView
+                    android:id="@+id/resend_otp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_margin="10dp"
+                    android:gravity="center_horizontal"
+                    android:text="वेरिफिकेशन कोड पुनः प्राप्त करें"
+                    android:textAlignment="center"
+                    android:textColor="@color/colorBlue"
+                    android:textSize="@dimen/text_size_xs"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/ll_password"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:gravity="center_horizontal"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="पासवर्ड दर्ज करें"
+                    app:boxBackgroundMode="filled"
+                    app:boxStrokeColor="@color/black"
+                    app:endIconMode="password_toggle"
+                    app:hintAnimationEnabled="true"
+                    app:hintTextColor="@color/colorBlue"
+                    app:startIconDrawable="@drawable/ic_pass">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/et_pass"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:backgroundTint="@color/white"
+                        android:maxLength="64"
+                        android:inputType="textPassword"
+                        android:singleLine="true"
+                        android:longClickable="false"
+                        android:textIsSelectable="false"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/text_size_xs" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="पासवर्ड की पुष्टि करें"
+                    app:boxBackgroundMode="filled"
+                    app:boxStrokeColor="@color/black"
+                    app:endIconMode="password_toggle"
+                    app:hintAnimationEnabled="true"
+                    app:hintTextColor="@color/colorBlue"
+                    app:startIconDrawable="@drawable/ic_pass">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/et_pass_verify"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:backgroundTint="@color/white"
+                        android:maxLength="64"
+                        android:inputType="textPassword"
+                        android:singleLine="true"
+                        android:longClickable="false"
+                        android:textIsSelectable="false"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/text_size_xs" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_setpass"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:backgroundTint="@color/colorGreenlight"
+                    android:text="सुरक्षित करें"
+                    android:textColor="@color/colorWhite"
+                    android:textSize="@dimen/text_size_x"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="320dp" />
+
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</FrameLayout>
